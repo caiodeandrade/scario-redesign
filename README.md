@@ -4,6 +4,6 @@ Protótipo não oficial, feito para apresentação. Site estático, sem build. S
 
     python3 -m http.server 8000
 
-Antes de publicar em scario.com.br: remover o `noindex` e a faixa de aviso, incluir `canonical`, `sitemap.xml` e dados estruturados das lojas, e confirmar horários e telefones.
+Antes de publicar em scario.com.br: remover o `noindex` e a faixa de aviso, incluir `canonical` e `sitemap.xml`, e confirmar horários e telefones (depois, incluir os dois nos dados estruturados do `<head>`, que já trazem matriz e lojas com URLs de scario.com.br).
 
 Fontes Saira e Barlow: SIL Open Font License.
