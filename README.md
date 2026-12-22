@@ -1,6 +1,6 @@
 # Scario Autopeças: proposta de redesign
 
-Protótipo não oficial, feito para apresentação. Site estático, sem build: abra `index.html` ou sirva a pasta.
+Protótipo não oficial, feito para apresentação. Site estático, sem build. São três páginas (`index.html`, `lojas/`, `quem-somos/`); topo e rodapé se repetem nelas, então mude nas três. Ao alterar CSS ou JS, aumente o `?v=` nos links.
 
     python3 -m http.server 8000
 

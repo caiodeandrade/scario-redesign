@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#060814">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -22,9 +22,9 @@
   <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu" aria-label="Principal">
     <a href="#pecas">Peças</a>
-    <a href="#lojas">Lojas</a>
-    <a href="#sobre">Sobre</a>
-    <a href="#vagas">Vagas</a>
+    <a href="lojas/">Lojas</a>
+    <a href="quem-somos/">Quem somos</a>
+    <a href="quem-somos/#vagas">Vagas</a>
   </nav>
 </header>
 
@@ -80,22 +80,44 @@
   <section class="faixa-marcas" id="marcas">
     <div class="miolo">
       <h2>Marcas que trabalhamos</h2>
+      <button class="pausar" type="button" aria-pressed="false">Pausar</button>
+    </div>
+    <div class="esteira">
       <ul class="marcas">
         <li>Castrol</li>
         <li>Cobreq</li>
         <li>Cofap</li>
         <li>Cop Bor</li>
-        <li><img src="assets/marcas/hipper.webp" alt="Hipper Freios" width="535" height="90" loading="lazy"></li>
+        <li><img src="assets/marcas/hipper.webp" alt="Hipper Freios" width="535" height="90"></li>
         <li>Lubrax</li>
         <li>Magneti Marelli</li>
         <li>Mahle</li>
         <li>Nakata</li>
-        <li><img src="assets/marcas/ngk.webp" alt="NGK" width="90" height="90" loading="lazy"></li>
-        <li><img src="assets/marcas/perfect.webp" alt="Perfect" width="860" height="90" loading="lazy"></li>
+        <li><img src="assets/marcas/ngk.webp" alt="NGK" width="90" height="90"></li>
+        <li><img src="assets/marcas/perfect.webp" alt="Perfect" width="860" height="90"></li>
         <li>Petronas</li>
         <li>Sampel</li>
         <li>SKF</li>
-        <li><img src="assets/marcas/syl.webp" alt="SYL" width="130" height="90" loading="lazy"></li>
+        <li><img src="assets/marcas/syl.webp" alt="SYL" width="130" height="90"></li>
+        <li>Valclei</li>
+        <li>Vonixx</li>
+      </ul>
+      <ul class="marcas" aria-hidden="true">
+        <li>Castrol</li>
+        <li>Cobreq</li>
+        <li>Cofap</li>
+        <li>Cop Bor</li>
+        <li><img src="assets/marcas/hipper.webp" alt="" width="535" height="90"></li>
+        <li>Lubrax</li>
+        <li>Magneti Marelli</li>
+        <li>Mahle</li>
+        <li>Nakata</li>
+        <li><img src="assets/marcas/ngk.webp" alt="" width="90" height="90"></li>
+        <li><img src="assets/marcas/perfect.webp" alt="" width="860" height="90"></li>
+        <li>Petronas</li>
+        <li>Sampel</li>
+        <li>SKF</li>
+        <li><img src="assets/marcas/syl.webp" alt="" width="130" height="90"></li>
         <li>Valclei</li>
         <li>Vonixx</li>
       </ul>
@@ -103,95 +125,33 @@
   </section>
 
   <section class="nevoa" id="lojas">
-    <div class="miolo bloco">
-      <div class="lojas-topo">
-        <div>
-          <h2>Sempre uma Scario perto de você</h2>
-          <p class="apoio">Segunda a sexta, das 8h às 18h. Para sábados e feriados, confirme com a loja.</p>
-        </div>
-        <button class="perto" type="button" hidden>Ver a mais próxima de mim</button>
-      </div>
-      <p class="status" role="status"></p>
-      <ol class="lista-lojas">
-        <li class="loja" data-lat="-23.4354031" data-lng="-46.7910779">
-          <h3>Morro Doce</h3>
-          <p class="endereco">R. Delsuc Alves de Magalhães, 502<br>Jardim Britânia, São Paulo</p>
-          <p class="nota"><strong>4,6</strong> no Google, 1.378 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20KM%2024%20ANHANGUERA&amp;destination_place_id=ChIJqeeIxx39zpQRagwi6qTIHGQ" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Morro Doce">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Morro%20Doce." target="_blank" rel="noopener" aria-label="Chamar a loja Morro Doce no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.4066543" data-lng="-46.8643866">
-          <h3>Polvilho</h3>
-          <p class="endereco">Av. Ten. Marques, 4471<br>Polvilho, Cajamar</p>
-          <p class="nota"><strong>4,5</strong> no Google, 528 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20POLVILHO&amp;destination_place_id=ChIJ___PXf0cz5QRXiqzSxgDvi8" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Polvilho">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Polvilho." target="_blank" rel="noopener" aria-label="Chamar a loja Polvilho no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.3200109" data-lng="-46.7252546">
-          <h3>Franco da Rocha</h3>
-          <p class="endereco">R. Dr. Hamilton Prado, 815<br>Franco da Rocha</p>
-          <p class="nota"><strong>4,7</strong> no Google, 767 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20FRANCO%20DA%20ROCHA&amp;destination_place_id=ChIJ01I3c8DlzpQRr8_mC5TNnng" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Franco da Rocha">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Franco%20da%20Rocha." target="_blank" rel="noopener" aria-label="Chamar a loja Franco da Rocha no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.4047247" data-lng="-46.7423257">
-          <h3>Perus</h3>
-          <p class="endereco">Av. Fiorelli Peccicacco, 770<br>Vila Fanton, São Paulo</p>
-          <p class="nota"><strong>4,7</strong> no Google, 372 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20PERUS&amp;destination_place_id=ChIJw6Rm3ov7zpQRnwXPdi-YBx8" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Perus">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Perus." target="_blank" rel="noopener" aria-label="Chamar a loja Perus no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.4336069" data-lng="-46.7211276">
-          <h3>Taipas</h3>
-          <p class="endereco">Estr. das Taipas, 3941<br>São Paulo</p>
-          <p class="nota"><strong>4,7</strong> no Google, 217 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20TAIPAS&amp;destination_place_id=ChIJo8-NyMD7zpQRLYTxErLFWwY" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Taipas">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Taipas." target="_blank" rel="noopener" aria-label="Chamar a loja Taipas no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.5208693" data-lng="-46.7504089">
-          <h3>Vila dos Remédios</h3>
-          <p class="endereco">Av. dos Remédios, 253<br>Vila dos Remédios, Osasco</p>
-          <p class="nota"><strong>4,6</strong> no Google, 145 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20REMEDIOS&amp;destination_place_id=ChIJdypRgTv_zpQRlhtqU0f99ps" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Vila dos Remédios">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Vila%20dos%20Rem%C3%A9dios." target="_blank" rel="noopener" aria-label="Chamar a loja Vila dos Remédios no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.2761429" data-lng="-46.742688">
-          <h3>Francisco Morato</h3>
-          <p class="endereco">R. Antônio Soriano Dias, 29<br>Belém Capela, Francisco Morato</p>
-          <p class="nota"><strong>4,6</strong> no Google, 117 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20MORATO&amp;destination_place_id=ChIJ2eVRfU3nzpQRpd6UBRDFRwc" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Francisco Morato">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Francisco%20Morato." target="_blank" rel="noopener" aria-label="Chamar a loja Francisco Morato no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-        <li class="loja" data-lat="-23.4957316" data-lng="-46.6841961">
-          <h3>Inajar de Souza</h3>
-          <p class="endereco">Av. Inajar de Souza, 1100<br>Limão, São Paulo</p>
-          <p class="nota"><strong>4,9</strong> no Google, 47 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20INAJAR&amp;destination_place_id=ChIJXXvi9xj5zpQRlQ4j5CiZCOM" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Inajar de Souza">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Inajar%20de%20Souza." target="_blank" rel="noopener" aria-label="Chamar a loja Inajar de Souza no WhatsApp">Chamar no WhatsApp</a></p>
-        </li>
-      </ol>
-      <p class="fonte">Notas consultadas no Google em 22/12/2026.</p>
-    </div>
-  </section>
-
-  <section class="miolo bloco sobre" id="sobre">
-    <div class="texto">
-      <h2>Quem somos</h2>
-      <p>Há mais de 25 anos impulsionamos o mercado automotivo. Nossa paixão pela qualidade e pelo atendimento move cada uma das nossas oito unidades.</p>
-      <p>Somos a parceira estratégica em reposição automotiva, atuando com agilidade e excelência para garantir que mecânicos e consumidores encontrem sempre as melhores soluções e produtos.</p>
-      <p>Trabalhando com marcas de referência e processos ágeis e transparentes, construímos uma parceria sólida com nossos clientes, entregando a confiança e a qualidade que eles buscam em cada relação comercial.</p>
-    </div>
-    <div class="texto">
-      <h3>Missão</h3>
-      <p>Estar cada vez mais próximo dos profissionais mecânicos e consumidores, comercializando os melhores itens para reposição automotiva com integridade, qualidade, agilidade na entrega e atendimento personalizado.</p>
-      <h3>Visão</h3>
-      <p>Atuar no mercado varejista de autopeças como referência em atendimento, variedade e disponibilidade de produtos, com preço justo e um sistema de entregas eficiente.</p>
-      <h3>Valores</h3>
-      <p>Foco no cliente, compromisso com resultado, agilidade, excelência, ética, transparência, humildade e valorização dos nossos colaboradores.</p>
-    </div>
-  </section>
-
-  <section class="nevoa" id="vagas">
-    <div class="miolo vagas">
+    <div class="miolo bloco resumo">
       <div>
-        <h2>Trabalhe na Scario</h2>
-        <p>As vagas e candidaturas ficam na Flash, nossa plataforma de recrutamento. Ela abre em outra aba.</p>
+        <h2>Sempre uma Scario perto de você</h2>
+        <p class="apoio">São 8 lojas entre São Paulo, Osasco, Cajamar, Franco da Rocha e Francisco Morato.</p>
+        <a class="botao" href="lojas/">Ver endereços e rotas</a>
       </div>
-      <a class="botao" href="https://scarioautopecas.vagas.flashapp.com.br/" target="_blank" rel="noopener">Ver vagas abertas</a>
+      <ul class="nomes-lojas">
+        <li><a href="lojas/#morro-doce">Morro Doce</a></li>
+        <li><a href="lojas/#polvilho">Polvilho</a></li>
+        <li><a href="lojas/#franco-da-rocha">Franco da Rocha</a></li>
+        <li><a href="lojas/#perus">Perus</a></li>
+        <li><a href="lojas/#taipas">Taipas</a></li>
+        <li><a href="lojas/#vila-dos-remedios">Vila dos Remédios</a></li>
+        <li><a href="lojas/#francisco-morato">Francisco Morato</a></li>
+        <li><a href="lojas/#inajar-de-souza">Inajar de Souza</a></li>
+      </ul>
     </div>
   </section>
+
+  <section class="miolo bloco resumo" id="sobre">
+    <h2>Há mais de 25 anos no mercado automotivo</h2>
+    <div>
+      <p>Somos a parceira estratégica em reposição automotiva, para que mecânicos e consumidores encontrem sempre as melhores soluções e produtos.</p>
+      <a class="botao" href="quem-somos/">Conhecer a Scario</a>
+    </div>
+  </section>
+
 </main>
 
 <footer class="rodape">
@@ -222,6 +182,6 @@
 </footer>
 
 <a class="zap flutuante" href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-<script src="script.js?v=4" defer></script>
+<script src="script.js?v=6" defer></script>
 </body>
 </html>
