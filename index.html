@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#060814">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -18,11 +18,11 @@
 
 <header class="topo">
   <a href="#inicio" class="logo"><img src="assets/logo.webp" alt="Scario Autopeças, início" width="760" height="326"></a>
+  <a class="compra" href="https://www.mercadolivre.com.br/loja/scario" target="_blank" rel="noopener">Comprar online</a>
   <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu" aria-label="Principal">
     <a href="#pecas">Peças</a>
     <a href="#lojas">Lojas</a>
-    <a href="#mercado-livre">Mercado Livre</a>
     <a href="#sobre">Sobre</a>
     <a href="#vagas">Vagas</a>
   </nav>
@@ -34,47 +34,47 @@
     <div class="faixas" aria-hidden="true"></div>
     <div class="miolo">
       <h1>Os melhores preços e a entrega mais rápida de São Paulo</h1>
-      <p>Do motor à suspensão, temos a solução. Diga a peça e o carro, e um especialista responde no WhatsApp.</p>
+      <p>Do motor à suspensão, temos a solução. Compre na nossa loja oficial no Mercado Livre ou fale com um especialista.</p>
+      <div class="chamadas">
+        <a class="compra" href="https://www.mercadolivre.com.br/loja/scario" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+        <a class="zap" href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
     </div>
   </section>
-
-  <form class="pedido miolo" id="orcamento" action="https://wa.me/551139122203" target="_blank" novalidate>
-    <h2>Peça seu orçamento</h2>
-    <div class="campo">
-      <label for="peca">Qual peça você procura?</label>
-      <input id="peca" type="text" autocomplete="off" placeholder="Ex.: amortecedor traseiro" maxlength="120" aria-describedby="erro-peca" required>
-      <p class="erro" id="erro-peca"></p>
-    </div>
-    <div class="campo">
-      <label for="carro">Qual carro e ano?</label>
-      <input id="carro" type="text" autocomplete="off" placeholder="Ex.: Fiesta 1.6 2012" maxlength="120" aria-describedby="erro-carro" required>
-      <p class="erro" id="erro-carro"></p>
-    </div>
-    <div class="campo">
-      <label for="loja">Loja de preferência</label>
-      <select id="loja"><option value="">Qualquer loja</option><option>Morro Doce</option><option>Polvilho</option><option>Franco da Rocha</option><option>Perus</option><option>Taipas</option><option>Vila dos Remédios</option><option>Francisco Morato</option><option>Inajar de Souza</option></select>
-    </div>
-    <button class="zap" type="submit">Pedir no WhatsApp</button>
-  </form>
 
   <dl class="provas miolo">
     <div><dt>de mercado</dt><dd>+25 anos</dd></div>
     <div><dt>na Grande São Paulo</dt><dd>8 lojas</dd></div>
-    <div><dt>de média em 3.571 avaliações no Google</dt><dd>4,6</dd></div>
     <div><dt>pela loja oficial no Mercado Livre</dt><dd>Todo o Brasil</dd></div>
   </dl>
 
+  <section class="ml" id="mercado-livre">
+    <div class="faixas" aria-hidden="true"></div>
+    <div class="miolo">
+      <h2>Compre online na nossa loja oficial do Mercado Livre</h2>
+      <ul>
+        <li>Loja oficial verificada</li>
+        <li>Mais de 8.800 seguidores</li>
+        <li>Envio para todo o Brasil</li>
+      </ul>
+      <a class="compra" href="https://www.mercadolivre.com.br/loja/scario" target="_blank" rel="noopener">Ver produtos e preços</a>
+    </div>
+  </section>
+
   <section class="miolo bloco" id="pecas">
     <h2>Do motor à suspensão</h2>
-    <p class="apoio">Escolha uma linha para começar seu pedido.</p>
     <ul class="categorias">
-        <li><a href="#orcamento" data-linha="Motor"><strong>Motor</strong><span>Correias, bombas e carcaças d'água, ignição</span></a></li>
-        <li><a href="#orcamento" data-linha="Suspensão e direção"><strong>Suspensão e direção</strong><span>Amortecedores, buchas, bombas de direção</span></a></li>
-        <li><a href="#orcamento" data-linha="Freios"><strong>Freios</strong><span>Discos, pastilhas e lonas</span></a></li>
-        <li><a href="#orcamento" data-linha="Embreagem"><strong>Embreagem</strong><span>Kits de embreagem</span></a></li>
-        <li><a href="#orcamento" data-linha="Óleos e lubrificantes"><strong>Óleos e lubrificantes</strong><span>Castrol, Lubrax, Petronas</span></a></li>
-        <li><a href="#orcamento" data-linha="Limpeza automotiva"><strong>Limpeza automotiva</strong><span>Ceras, revitalizadores e proteção</span></a></li>
+        <li><strong>Motor</strong><span>Correias, bombas e carcaças d'água, ignição</span></li>
+        <li><strong>Suspensão e direção</strong><span>Amortecedores, buchas, bombas de direção</span></li>
+        <li><strong>Freios</strong><span>Discos, pastilhas e lonas</span></li>
+        <li><strong>Embreagem</strong><span>Kits de embreagem</span></li>
+        <li><strong>Óleos e lubrificantes</strong><span>Castrol, Lubrax, Petronas</span></li>
+        <li><strong>Limpeza automotiva</strong><span>Ceras, revitalizadores e proteção</span></li>
     </ul>
+    <div class="chamadas">
+      <a class="compra" href="https://www.mercadolivre.com.br/loja/scario" target="_blank" rel="noopener">Procurar no Mercado Livre</a>
+      <a class="zap" href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+    </div>
   </section>
 
   <section class="faixa-marcas" id="marcas">
@@ -117,61 +117,52 @@
           <h3>Morro Doce</h3>
           <p class="endereco">R. Delsuc Alves de Magalhães, 502<br>Jardim Britânia, São Paulo</p>
           <p class="nota"><strong>4,6</strong> no Google, 1.378 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20KM%2024%20ANHANGUERA&amp;destination_place_id=ChIJqeeIxx39zpQRagwi6qTIHGQ" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Morro Doce">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Morro%20Doce." target="_blank" rel="noopener" aria-label="Chamar a loja Morro Doce no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20KM%2024%20ANHANGUERA&amp;destination_place_id=ChIJqeeIxx39zpQRagwi6qTIHGQ" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Morro Doce">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Morro%20Doce." target="_blank" rel="noopener" aria-label="Chamar a loja Morro Doce no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.4066543" data-lng="-46.8643866">
           <h3>Polvilho</h3>
           <p class="endereco">Av. Ten. Marques, 4471<br>Polvilho, Cajamar</p>
           <p class="nota"><strong>4,5</strong> no Google, 528 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20POLVILHO&amp;destination_place_id=ChIJ___PXf0cz5QRXiqzSxgDvi8" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Polvilho">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Polvilho." target="_blank" rel="noopener" aria-label="Chamar a loja Polvilho no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20POLVILHO&amp;destination_place_id=ChIJ___PXf0cz5QRXiqzSxgDvi8" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Polvilho">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Polvilho." target="_blank" rel="noopener" aria-label="Chamar a loja Polvilho no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.3200109" data-lng="-46.7252546">
           <h3>Franco da Rocha</h3>
           <p class="endereco">R. Dr. Hamilton Prado, 815<br>Franco da Rocha</p>
           <p class="nota"><strong>4,7</strong> no Google, 767 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20FRANCO%20DA%20ROCHA&amp;destination_place_id=ChIJ01I3c8DlzpQRr8_mC5TNnng" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Franco da Rocha">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Franco%20da%20Rocha." target="_blank" rel="noopener" aria-label="Chamar a loja Franco da Rocha no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20FRANCO%20DA%20ROCHA&amp;destination_place_id=ChIJ01I3c8DlzpQRr8_mC5TNnng" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Franco da Rocha">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Franco%20da%20Rocha." target="_blank" rel="noopener" aria-label="Chamar a loja Franco da Rocha no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.4047247" data-lng="-46.7423257">
           <h3>Perus</h3>
           <p class="endereco">Av. Fiorelli Peccicacco, 770<br>Vila Fanton, São Paulo</p>
           <p class="nota"><strong>4,7</strong> no Google, 372 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20PERUS&amp;destination_place_id=ChIJw6Rm3ov7zpQRnwXPdi-YBx8" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Perus">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Perus." target="_blank" rel="noopener" aria-label="Chamar a loja Perus no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20PERUS&amp;destination_place_id=ChIJw6Rm3ov7zpQRnwXPdi-YBx8" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Perus">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Perus." target="_blank" rel="noopener" aria-label="Chamar a loja Perus no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.4336069" data-lng="-46.7211276">
           <h3>Taipas</h3>
           <p class="endereco">Estr. das Taipas, 3941<br>São Paulo</p>
           <p class="nota"><strong>4,7</strong> no Google, 217 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20TAIPAS&amp;destination_place_id=ChIJo8-NyMD7zpQRLYTxErLFWwY" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Taipas">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Taipas." target="_blank" rel="noopener" aria-label="Chamar a loja Taipas no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20TAIPAS&amp;destination_place_id=ChIJo8-NyMD7zpQRLYTxErLFWwY" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Taipas">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Taipas." target="_blank" rel="noopener" aria-label="Chamar a loja Taipas no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.5208693" data-lng="-46.7504089">
           <h3>Vila dos Remédios</h3>
           <p class="endereco">Av. dos Remédios, 253<br>Vila dos Remédios, Osasco</p>
           <p class="nota"><strong>4,6</strong> no Google, 145 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20REMEDIOS&amp;destination_place_id=ChIJdypRgTv_zpQRlhtqU0f99ps" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Vila dos Remédios">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Vila%20dos%20Rem%C3%A9dios." target="_blank" rel="noopener" aria-label="Chamar a loja Vila dos Remédios no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20REMEDIOS&amp;destination_place_id=ChIJdypRgTv_zpQRlhtqU0f99ps" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Vila dos Remédios">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Vila%20dos%20Rem%C3%A9dios." target="_blank" rel="noopener" aria-label="Chamar a loja Vila dos Remédios no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.2761429" data-lng="-46.742688">
           <h3>Francisco Morato</h3>
           <p class="endereco">R. Antônio Soriano Dias, 29<br>Belém Capela, Francisco Morato</p>
           <p class="nota"><strong>4,6</strong> no Google, 117 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20MORATO&amp;destination_place_id=ChIJ2eVRfU3nzpQRpd6UBRDFRwc" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Francisco Morato">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Francisco%20Morato." target="_blank" rel="noopener" aria-label="Chamar a loja Francisco Morato no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20MORATO&amp;destination_place_id=ChIJ2eVRfU3nzpQRpd6UBRDFRwc" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Francisco Morato">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Francisco%20Morato." target="_blank" rel="noopener" aria-label="Chamar a loja Francisco Morato no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
         <li class="loja" data-lat="-23.4957316" data-lng="-46.6841961">
           <h3>Inajar de Souza</h3>
           <p class="endereco">Av. Inajar de Souza, 1100<br>Limão, São Paulo</p>
           <p class="nota"><strong>4,9</strong> no Google, 47 avaliações <span class="distancia"></span></p>
-          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20INAJAR&amp;destination_place_id=ChIJXXvi9xj5zpQRlQ4j5CiZCOM" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Inajar de Souza">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Inajar%20de%20Souza." target="_blank" rel="noopener" aria-label="Chamar a loja Inajar de Souza no WhatsApp">Chamar no WhatsApp</a></p>
+          <p class="acoes"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SCARIO%20INAJAR&amp;destination_place_id=ChIJXXvi9xj5zpQRlQ4j5CiZCOM" target="_blank" rel="noopener" aria-label="Traçar rota até a loja Inajar de Souza">Traçar rota</a><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20loja%20Inajar%20de%20Souza." target="_blank" rel="noopener" aria-label="Chamar a loja Inajar de Souza no WhatsApp">Chamar no WhatsApp</a></p>
         </li>
       </ol>
       <p class="fonte">Notas consultadas no Google em 22/12/2026.</p>
-    </div>
-  </section>
-
-  <section class="ml" id="mercado-livre">
-    <div class="faixas" aria-hidden="true"></div>
-    <div class="miolo">
-      <h2>Está longe de uma loja? Compre no Mercado Livre</h2>
-      <p>Loja oficial, com mais de 8.800 seguidores e envio para todo o Brasil.</p>
-      <a class="botao-claro" href="https://www.mercadolivre.com.br/loja/scario" target="_blank" rel="noopener">Abrir a loja oficial</a>
     </div>
   </section>
 
@@ -212,7 +203,7 @@
     <div>
       <h2>Contato</h2>
       <ul>
-        <li><a href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20preciso%20de%20uma%20pe%C3%A7a.%20Pe%C3%A7a%3A%20/%20Carro%20e%20ano%3A%20" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="tel:+551139122203">(11) 3912-2203</a></li>
         <li><a href="https://instagram.com/scarioautopecas" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="https://www.facebook.com/share/197z65gZsY/" target="_blank" rel="noopener">Facebook</a></li>
@@ -230,7 +221,7 @@
   </div>
 </footer>
 
-<a class="zap flutuante" href="https://wa.me/551139122203?text=Ol%C3%A1%2C%20Scario%21%20Vim%20pelo%20site%20e%20preciso%20de%20uma%20pe%C3%A7a.%20Pe%C3%A7a%3A%20/%20Carro%20e%20ano%3A%20" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-<script src="script.js" defer></script>
+<a class="zap flutuante" href="https://wa.me/551139122203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+<script src="script.js?v=4" defer></script>
 </body>
 </html>

@@ -1,5 +1,3 @@
-const WHATSAPP = "551139122203";
-
 // Menu no celular
 const botaoMenu = document.querySelector(".abrir-menu");
 const menu = document.getElementById("menu");
@@ -17,51 +15,6 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-// Pedido de orçamento
-const pedido = document.getElementById("orcamento");
-const avisos = {
-  peca: "Escreva o nome da peça ou o que o carro está apresentando.",
-  carro: "Escreva o modelo e o ano, para acharmos a peça certa.",
-};
-
-function validar(campo) {
-  const vazio = campo.value.trim() === "";
-  campo.setAttribute("aria-invalid", vazio);
-  document.getElementById("erro-" + campo.id).textContent = vazio ? avisos[campo.id] : "";
-  return !vazio;
-}
-
-for (const id of Object.keys(avisos)) {
-  const campo = document.getElementById(id);
-  campo.addEventListener("input", () => { if (campo.getAttribute("aria-invalid") === "true") validar(campo); });
-}
-
-pedido.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const { peca, carro, loja } = pedido.elements;
-  const invalidos = [peca, carro].filter((campo) => !validar(campo));
-  if (invalidos.length) return invalidos[0].focus();
-
-  const linhas = [
-    "Olá, Scario! Vim pelo site e quero um orçamento.",
-    "Peça: " + peca.value.trim(),
-    "Carro: " + carro.value.trim(),
-  ];
-  if (loja.value) linhas.push("Loja: " + loja.value);
-  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(linhas.join("\n"))}`, "_blank", "noopener");
-});
-
-// Escolher uma linha de peças começa o preenchimento do pedido
-document.querySelector(".categorias").addEventListener("click", (e) => {
-  const link = e.target.closest("[data-linha]");
-  if (!link) return;
-  e.preventDefault();
-  const { peca } = pedido.elements;
-  peca.value = link.dataset.linha + ": ";
-  pedido.scrollIntoView();
-  peca.focus({ preventScroll: true });
-});
-
 // O botão flutuante some onde já existe um WhatsApp mais específico
 const flutuante = document.querySelector(".flutuante");
 const visiveis = new Set();
@@ -71,8 +24,8 @@ const observador = new IntersectionObserver((alvos) => {
     else visiveis.delete(target);
   }
   flutuante.classList.toggle("escondido", visiveis.size > 0);
-});
-observador.observe(pedido);
+}, { rootMargin: "-80px 0px 0px" }); // desconta o cabeçalho fixo
+observador.observe(document.querySelector(".abertura .chamadas"));
 observador.observe(document.getElementById("lojas"));
 
 // Loja mais próxima
