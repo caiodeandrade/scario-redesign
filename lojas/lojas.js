@@ -18,7 +18,7 @@ function ordenarLojas({ coords }) {
 
   for (const { el, km } of lojas) {
     el.querySelector(".distancia").textContent =
-      `A ${km.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} km de você, em linha reta`;
+      `A ${km.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} km de você`;
     lista.append(el);
   }
   status.textContent = `A mais próxima é a loja ${lojas[0].el.querySelector("h2").textContent}.`;
