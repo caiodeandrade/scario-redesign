@@ -24,12 +24,3 @@ if (chamadas) {
     { rootMargin: "-80px 0px 0px" } // desconta o cabeçalho fixo
   ).observe(chamadas);
 }
-
-// Pausar a faixa de marcas
-const pausar = document.querySelector(".pausar");
-if (pausar) {
-  pausar.addEventListener("click", () => {
-    const parada = document.querySelector(".esteira").classList.toggle("parada");
-    pausar.setAttribute("aria-pressed", parada);
-  });
-}
