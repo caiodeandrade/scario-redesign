@@ -42,12 +42,12 @@ h3{font-size:1.125rem;font-weight:700}
   border:0;border-radius:4px;font:600 1.0625rem/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer;
 }
 .zap{background:var(--zap);color:#04200F}
-.zap:hover{background:#3BE27A}
+.zap:hover{background:#3BE27A;box-shadow:0 10px 28px rgba(37,211,102,.55)}
 .botao{background:var(--azul);color:#fff}
 .botao:hover{background:#01018C}
 .compra{background:var(--ml);color:#1B1B3A}
-.compra:hover{background:#FFF066}
-.zap,.compra{gap:10px}
+.compra:hover{background:#FFF066;box-shadow:0 10px 28px rgba(255,230,0,.45)}
+.zap,.compra{gap:10px;transition:box-shadow .25s}
 .zap::before{content:"";flex:none;width:24px;height:24px;background:url(assets/whatsapp.svg) center/contain no-repeat}
 .compra::before{content:"";flex:none;width:36px;height:26px;background:url(assets/meli.svg) center/contain no-repeat}
 .chamadas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
@@ -214,6 +214,6 @@ h3{font-size:1.125rem;font-weight:700}
   html{scroll-behavior:auto}
   .esteira{animation:none;width:auto;overflow-x:auto}
   .esteira [aria-hidden]{display:none}
-  .flutuante{transition:none}
+  .zap,.compra,.flutuante{transition:none}
   .flutuante:hover{transform:none}
 }
