@@ -161,7 +161,12 @@ h3{font-size:1.125rem;font-weight:700}
 .rodape a:hover{color:#fff}
 .rodape address{font-style:normal;line-height:1.8}
 
-.flutuante{position:fixed;right:20px;bottom:20px;z-index:9;box-shadow:0 6px 20px rgba(6,8,20,.3)}
+.flutuante{
+  position:fixed;right:20px;bottom:20px;z-index:9;width:62px;height:62px;padding:0;border-radius:50%;
+  box-shadow:0 10px 26px rgba(37,211,102,.5);transition:transform .25s,box-shadow .25s;
+}
+.flutuante::before{width:34px;height:34px}
+.flutuante:hover{transform:scale(1.08);box-shadow:0 14px 34px rgba(37,211,102,.7)}
 .flutuante.escondido{visibility:hidden}
 
 @media (min-width:901px) and (max-width:1180px){
@@ -209,4 +214,6 @@ h3{font-size:1.125rem;font-weight:700}
   html{scroll-behavior:auto}
   .esteira{animation:none;width:auto;overflow-x:auto}
   .esteira [aria-hidden]{display:none}
+  .flutuante{transition:none}
+  .flutuante:hover{transform:none}
 }
