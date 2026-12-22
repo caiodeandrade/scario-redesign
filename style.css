@@ -124,6 +124,13 @@ h3{font-size:1.125rem;font-weight:700}
 .nomes-lojas{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
 .nomes-lojas a{display:block;padding:12px 0;border-top:1px solid #A9B3D6;font-weight:600;text-underline-offset:4px}
 
+/* Chamada final para o Mercado Livre */
+.gancho{background:var(--azul);color:#fff}
+.gancho .miolo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;padding-block:48px}
+.gancho h2{color:#fff}
+.gancho p{margin-top:8px;font-size:1.1875rem}
+.gancho .compra{min-height:56px;padding-inline:30px;font-size:1.1875rem}
+
 /* Capa das páginas internas */
 .capa{position:relative;overflow:hidden;background:var(--noite);color:#fff}
 .capa .miolo{position:relative;padding-block:clamp(40px,6vw,72px)}
@@ -202,7 +209,7 @@ h3{font-size:1.125rem;font-weight:700}
   .categorias li{padding:16px 0}
   .ml .faixas,.capa .faixas{display:none}
   .ml ul{flex-direction:column}
-  .perto,.vagas .botao,.ml .compra{width:100%}
+  .perto,.vagas .botao,.ml .compra,.gancho .compra{width:100%}
 }
 
 @media (max-width:359px){.topo>.compra::before{display:none}}
