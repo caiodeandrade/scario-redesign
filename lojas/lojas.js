@@ -24,14 +24,22 @@ function ordenarLojas({ coords }) {
   status.textContent = `A mais próxima é a loja ${lojas[0].el.querySelector("h2").textContent}.`;
 }
 
+function localizar() {
+  botaoPerto.hidden = true;
+  status.textContent = "Permita a localização para ver primeiro as lojas mais perto de você. Ela não sai do seu aparelho.";
+  navigator.geolocation.getCurrentPosition(
+    ordenarLojas,
+    () => {
+      status.textContent = "Não conseguimos ver sua localização. Libere o acesso no navegador ou escolha a loja na lista.";
+      botaoPerto.hidden = false;
+    },
+    { timeout: 10000, maximumAge: 300000 }
+  );
+}
+
 if ("geolocation" in navigator) {
-  botaoPerto.hidden = false;
-  botaoPerto.addEventListener("click", () => {
-    status.textContent = "Procurando a loja mais próxima…";
-    navigator.geolocation.getCurrentPosition(
-      ordenarLojas,
-      () => { status.textContent = "Não conseguimos ver sua localização. Libere o acesso no navegador ou escolha a loja na lista."; },
-      { timeout: 10000, maximumAge: 300000 }
-    );
-  });
+  botaoPerto.addEventListener("click", localizar);
+  // Quem chega pelo link de uma loja já escolheu: não reordena sozinho
+  if (location.hash) botaoPerto.hidden = false;
+  else localizar();
 }
